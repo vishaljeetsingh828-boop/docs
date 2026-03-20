@@ -62,4 +62,4 @@ This roadmap tracks the progression from algorithmic foundations to complex dist
 | **Storage** | S3 Lite, Distributed KV Store | [S3 Lite](./system_design_hld/architectures/distributed_storage/S3_LITE.md) |
 
 ---
-*Follow the full [Engineering Mastery Dashboard](./engineering_metrics.md) to track progress and confidence scores.*
+*Follow the full [Engineering Mastery Dashboard](./dashboard/engineering_metrics.md) to track progress and confidence scores.*
