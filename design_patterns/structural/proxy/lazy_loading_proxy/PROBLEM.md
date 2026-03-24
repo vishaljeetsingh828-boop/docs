@@ -1,7 +1,7 @@
 ---
-impact: "Medium"    # Low | Medium | High
-nr: false           # No Review Required (true/false)
-confidence: 2       # 1 (Learning) to 5 (Mastered)
+impact: "Medium"
+nr: false
+confidence: 2
 ---
 # 🕵️ Proxy: Smart Lazy-Loading Video Player
 
@@ -101,11 +101,6 @@ sequenceDiagram
                 video = RealVideo(name)  # Each one reads a 2GB file
                 self.videos.append(video)
             # App crashes before the user even sees the menu 💀
-    ```
-
-???+ success "The Hero's Code (With Pattern)"
-    ```python
-    --8<-- "design_patterns/structural/proxy/lazy_loading_proxy/lazy_loading_proxy.py"
     ```
 
 ???+ success "The Hero's Code (With Pattern)"

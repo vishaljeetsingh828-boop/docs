@@ -1,7 +1,7 @@
 ---
-impact: "Medium"    # Low | Medium | High
-nr: false           # No Review Required (true/false)
-confidence: 2       # 1 (Learning) to 5 (Mastered)
+impact: "Medium"
+nr: false
+confidence: 2
 ---
 # 🌉 Bridge Pattern: Multi-Platform Remote Control
 
@@ -112,11 +112,6 @@ sequenceDiagram
         def toggle_power(self): ...
         def mute(self): ...
     # Adding one more brand = 2 more classes. Adding one more remote type = N more classes!
-    ```
-
-???+ success "The Hero's Code (With Pattern)"
-    ```python
-    --8<-- "design_patterns/structural/bridge/remote_control/remote_control.py"
     ```
 
 ???+ success "The Hero's Code (With Pattern)"
